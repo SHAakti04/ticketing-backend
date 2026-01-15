@@ -1,0 +1,20 @@
+# Maven
+/target/
+
+# Eclipse
+/.classpath
+/.project
+/.settings/
+/bin/
+
+# Logs
+*.log
+
+# Env
+.env
+application.properties
+application.yml
+
+# IDEs
+.idea/
+.vscode/
